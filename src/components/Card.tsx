@@ -1,5 +1,4 @@
 import { Card as CardType, SUIT_SYMBOLS, Suit } from '@/types/card';
-import { cardToString } from '@/utils/deck';
 
 interface CardProps {
   card: CardType;

@@ -1,5 +1,4 @@
-import { GameState, GameConfig, Player, Street, GameAction, PlayerAction } from '@/types/game';
-import { Card } from '@/types/card';
+import { GameState, GameConfig, Player, GameAction, PlayerAction } from '@/types/game';
 import { Deck } from '@/utils/deck';
 
 /**

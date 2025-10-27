@@ -1,4 +1,4 @@
-import { Card, Rank, Suit, RANK_VALUES } from '@/types/card';
+import { Card, Rank, RANK_VALUES } from '@/types/card';
 import {
   HandRanking,
   HandResult,

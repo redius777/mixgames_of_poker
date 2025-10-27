@@ -146,13 +146,6 @@ export class StudEngine extends BaseGameEngine {
   }
 
   /**
-   * プレイヤーのダウンカードを取得
-   */
-  private getDownCards(player: Player): Card[] {
-    return player.cards.filter(card => !card.isFaceUp);
-  }
-
-  /**
    * 次のストリートに進む
    */
   nextStreet(): void {
